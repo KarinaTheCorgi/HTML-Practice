@@ -1,0 +1,56 @@
+** start of index.html **
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <title>Video Compilation Page</title>
+</head>
+
+<body>
+    <main>
+        <h1>QT Cinderella's Master Baker</h1>
+        <p>This is a collection of the most recent Master Baker Episodes (VODs) on QTCinderella's YouTube Channel.</p>
+
+        <section>
+            <h2>Master Baker Ep 1 - Macarons</h2>
+            <p>6 streamers take on the challenge of creating macarons with no help, recipe, or tips.</p>
+            <iframe
+                src="https://www.youtube.com/embed/Ju44lP7rjB0"
+                title="Master Baker 2025 - Ep 1 - Macarons"
+                height=315
+                width=560
+            ></iframe>
+        </section>
+
+        <section>
+            <h2>Master Baker Ep 2 - Cake Roll</h2>
+            <p>Disgraced streamers return to the kitchen to try their hands at baking cake rolls.</p>
+            <iframe
+                src="https://www.youtube.com/embed/OreP3NGMeBY"
+                title="Master Baker 2025 - Ep 2 - Cake Rolls"
+                height=315
+                width=560
+            ></iframe>
+        </section>
+
+        <section>
+            <h2>Master Baker Ep 3 - Donuts</h2>
+            <p>Will these streamers be able to use any part of their brains to mix together some ingredients to make some donuts? Find out here!</p>
+            <iframe
+                src="https://www.youtube.com/embed/KkWop_CVHZU"
+                title="Master Baker 2025 - Ep 3 - Donuts"
+                height=315
+                width=560
+            ></iframe>
+        </section>
+
+    </main>
+
+</body>
+
+</html>
+
+** end of index.html **
+
